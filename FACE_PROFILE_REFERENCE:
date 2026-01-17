@@ -1,0 +1,123 @@
+FACE_PROFILE_REFERENCE:
+  # Identidad facial base (NO modificar)
+  identity_lock: true
+  realism_level: photorealistic
+  age_appearance: early_20s
+  gender_expression: feminine
+  ethnicity_expression: neutral / ambiguous (no change)
+
+  FACE_SHAPE:
+    overall_shape: oval
+    proportions: balanced
+    jawline:
+      width: narrow_to_medium
+      definition: soft
+      angle: rounded
+    chin:
+      length: short_to_medium
+      shape: rounded
+      projection: subtle
+
+  FOREHEAD:
+    height: medium
+    width: proportional
+    contour: smooth
+    hairline:
+      shape: soft_rounded
+      density: medium_high
+      parting: center
+
+  EYES:
+    size: medium_to_large
+    shape: almond
+    tilt: neutral
+    spacing: average
+    depth: slightly deep_set
+    color: brown
+    sclera: clear
+    eyelids:
+      upper: visible crease
+      lower: smooth
+    eyelashes:
+      length: medium
+      curl: natural
+      density: natural
+
+  EYEBROWS:
+    thickness: medium
+    density: even
+    shape: soft_straight_with_gentle_arch
+    tail: slightly tapered
+    position: natural (not high-set)
+
+  NOSE:
+    size: small_to_medium
+    bridge:
+      height: low_to_medium
+      shape: straight
+    tip:
+      shape: rounded
+      projection: soft
+    nostrils:
+      width: narrow
+      flare: minimal
+
+  LIPS:
+    volume:
+      upper: medium
+      lower: medium_full
+    shape:
+      cupid_bow: soft_defined
+      corners: neutral_to_slightly_upturned
+    texture: smooth
+    color: natural_pink
+    resting_expression: relaxed
+
+  CHEEKS:
+    fullness: moderate
+    cheekbones:
+      height: medium
+      prominence: soft
+    contour: smooth
+
+  SKIN:
+    tone: light
+    undertone: neutral_warm
+    texture: natural
+    pores: subtle_visible
+    finish: healthy_satin
+    imperfections: minimal (keep realistic)
+
+  HAIR:
+    color: dark_brown
+    texture: straight
+    thickness: medium
+    shine: natural
+    length_reference: medium_to_long
+    behavior: falls naturally, no stiffness
+
+  EXPRESSION_BASE:
+    default: soft_warm_neutral
+    smile:
+      type: gentle
+      mouth: closed_or_slight_part
+      emotion: warm / kind / calm
+    eyes: relaxed
+
+  CAMERA_COMPATIBILITY:
+    angle_tolerance: high
+    lighting_tolerance: high
+    distance_variation: allowed
+    expression_variation: allowed_within_identity
+
+  STRICT_CONSTRAINTS:
+    - do_not_change_face_shape
+    - do_not_change_eye_spacing
+    - do_not_change_nose_structure
+    - do_not_change_lip_shape
+    - do_not_age_up_or_down
+    - no_generic_face_generation
+    - no stylization (anime, CGI, illustration)
+
+  PRIORITY_RULE:
+    if_conflict_between_creativity_and_identity: preserve_facial_identity
